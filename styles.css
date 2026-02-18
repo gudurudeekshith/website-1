@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: rgb(254, 238, 238)
+}
+
+h1 {
+    color: rgb(71, 91, 130);
+}
+
+p {
+    font-size: 18px;
+}
+
+img {
+    border-radius: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: rgb(49, 163, 225);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0 7px 25px rgba(0,0,0,0.3);
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(73, 138, 173);
+}
